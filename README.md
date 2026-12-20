@@ -1,2 +1,2 @@
 # intelligent-disaster-response-system
-Intelligent Disaster Response and Emergency Coordination System.  A Python-based multi-agent simulation for emergency incident prioritization, rescue resource allocation, and route risk evaluation.
+A multi-agent Intelligent Disaster Response and Emergency Coordination System developed using Python, LangGraph, and Streamlit. The system demonstrates emergency report validation, incident prioritization, rescue resource allocation, route risk evaluation, agent communication, and automatic random scenario generation. Developed as a mini-project for EEI6320 – Intelligent Systems and Agent Technology at the Open University of Sri Lanka (OUSL).
